@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RNM - Soluções Digitais</title>
+  <meta name="description" content="RNM - Soluções digitais sob medida: criação de sites modernos, sistemas web e scripts personalizados para o seu negócio.">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container head">
+      <img class="logo" src="imagens/logo.png" alt="Logo RNM">
+      <div class="hamburger-menu" id="hamburger-menu">
+        <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+      </div>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="container" id="inicio">
+    <section class="hero">
+      <h1>Impulsione Seu Negócio: Soluções Digitais Sob Medida</h1>
+      <p>Transforme suas ideias em realidade digital com nossos serviços de tecnologia. Sites modernos, sistemas sob medida e automação para otimizar processos e impulsionar resultados.</p>
+      <a href="https://wa.me/5511976363840" target="_blank"><button class="solicite">Solicite nossos serviços</button></a>
+    </section>
+
+    <!-- Cards -->
+    <section class="card">
+      <div>
+        <h3>Design Moderno</h3>
+        <p>Visual atrativo e navegação intuitiva, garantindo ótima experiência ao usuário.</p>
+      </div>
+      <div>
+        <h3>Responsivo</h3>
+        <p>Sites perfeitos em qualquer dispositivo: computador, tablet ou celular.</p>
+      </div>
+      <div>
+        <h3>Focado em Resultados</h3>
+        <p>Estratégia digital para atrair e converter clientes, aumentando seu sucesso online.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="sobre">
+    <p>&copy; 2025 RNM - Todos os direitos reservados.</p>
+    <p>
+      <a href="mailto:contato@rnmsolucoes.com">renatonm9@rnmsolucoes.com</a>
+    </p>
+  </footer>
+
+  <!-- Botão WhatsApp -->
+  <a href="https://wa.me/5511976363840" target="_blank" class="whatsapp-float">💬</a>
+
+  <!-- Script -->
+  <script>
+    const burger = document.getElementById('hamburger-menu');
+    const nav = document.getElementById('main-nav');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('active');
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
